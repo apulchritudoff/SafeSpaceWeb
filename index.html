@@ -14,7 +14,7 @@
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="/">
+  <base href="/SafeSpaceWeb/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -42,10 +42,7 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script>
-    // A back/forward cache restore would otherwise resume the signed-in app.
-    window.addEventListener('pagehide', (event) => {
-      if (event.persisted) document.documentElement.style.visibility = 'hidden';
-    });
+    document.documentElement.style.visibility = '';
     window.addEventListener('pageshow', (event) => {
       if (event.persisted) window.location.reload();
     });
